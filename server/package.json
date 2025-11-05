@@ -1,0 +1,22 @@
+{
+  "name": "mousetrack-server",
+  "version": "1.0.0",
+  "description": "Mouse activity tracking backend using Parse Server and MongoDB Atlas.",
+  "main": "app.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/parse-community/parse-server-example"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.1",
+    "parse-server": "^6.5.1",
+    "dotenv": "^16.4.5"
+  },
+  "scripts": {
+    "start": "node app.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
